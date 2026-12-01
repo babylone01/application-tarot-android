@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarot multijoueur sur Android : jouer en ligne depuis son téléphone</title>
+<meta name="description" content="Application jeu de tarot Android : tarot multijoueur en ligne à 3, 4 ou 5, salons privés sur invitation, amis connectés, chat traduit et tournoi du week-end. Gratuit sur Google Play.">
+<link rel="canonical" href="https://tarot-gothique-2026.site/tarot-multijoueur-android.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Tarot multijoueur sur Android : jouer en ligne depuis son téléphone">
+<meta property="og:description" content="Application jeu de tarot Android : tarot multijoueur en ligne à 3, 4 ou 5, salons privés sur invitation, amis connectés, chat traduit et tournoi du week-end. Gratuit sur Google Play.">
+<meta property="og:url" content="https://tarot-gothique-2026.site/tarot-multijoueur-android.html">
+<meta property="og:image" content="https://tarot-gothique-2026.site/images/application-jeu-de-tarot-android-tournoi-week-end.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+header.bandeau{position:relative;overflow:hidden;background:#000}
+header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+header.bandeau::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--fond) 8%,rgba(7,8,15,.55) 55%,rgba(7,8,15,.2))}
+header.bandeau .titre{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:clamp(80px,22vh,200px) 16px 36px}
+h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.chapo{font-size:1.12rem;max-width:720px;margin:0 0 1.2em}
+.boutons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:13px 20px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07080f;text-decoration:none;font-weight:700}
+.btn.sec{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.statut{max-width:720px;margin:16px 0 0;font-size:.95rem;color:var(--doux)}
+nav.menu{position:sticky;top:0;z-index:5;background:rgba(10,12,24,.95);border-bottom:1px solid var(--bord);font-size:.95rem}
+nav.menu ul{display:flex;gap:18px;list-style:none;margin:0 auto;padding:10px 16px;max-width:1000px;overflow-x:auto;white-space:nowrap}
+nav.menu a{text-decoration:none}
+main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
+h2{font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
+h3{font-size:1.12rem;margin:0 0 .35em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1em 0}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:16px}
+.carte p{margin:0;color:var(--doux);font-size:.96rem}
+figure{margin:1em 0}
+figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--bord);display:block}
+figcaption{color:var(--doux);font-size:.88rem;margin-top:6px}
+ol.etapes{counter-reset:e;list-style:none;padding:0}
+ol.etapes li{counter-increment:e;position:relative;padding:0 0 12px 46px}
+ol.etapes li::before{content:counter(e);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--accent2);color:#07080f;font-weight:700;display:grid;place-items:center}
+.encadre{background:var(--carte);border-left:4px solid var(--accent2);padding:14px 18px;border-radius:8px;margin:1.4em 0}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-align:center;padding:24px 16px}
+@media (max-width:700px){.duo{grid-template-columns:1fr}body{font-size:16px}}
+.badge-play{display:inline-flex;align-items:center;gap:.6rem;background:#000;color:#fff!important;border:1px solid #a6a6a6;border-radius:10px;padding:.45rem 1.1rem .45rem .8rem;text-decoration:none!important;line-height:1.15;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.45)}.badge-play:hover,.badge-play:focus-visible{border-color:#fff;outline:none}.badge-play svg{width:28px;height:28px;flex:none}.badge-play span{display:flex;flex-direction:column;text-align:left}.badge-play small{font-size:.72rem;letter-spacing:.02em;opacity:.9}.badge-play strong{font-size:1.25rem;font-weight:600}
+.fil{font-size:.9rem;color:var(--doux);margin:0 0 .8em}.fil a{color:var(--doux)}</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Le tarot multijoueur sur Android", "description": "Application jeu de tarot Android : tarot multijoueur en ligne à 3, 4 ou 5, salons privés sur invitation, amis connectés, chat traduit et tournoi du week-end. Gratuit sur Google Play.", "inLanguage": "fr-FR", "url": "https://tarot-gothique-2026.site/tarot-multijoueur-android.html", "image": "https://tarot-gothique-2026.site/images/application-jeu-de-tarot-android-tournoi-week-end.webp", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "Cyril Darbost"}, "isPartOf": {"@id": "https://tarot-gothique-2026.site/#site"}, "about": {"@type": "MobileApplication", "name": "Tarot Gothique 2026", "operatingSystem": "Android"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Application jeu de tarot Android", "item": "https://tarot-gothique-2026.site/"}, {"@type": "ListItem", "position": 2, "name": "Le tarot multijoueur sur Android", "item": "https://tarot-gothique-2026.site/tarot-multijoueur-android.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le tarot multijoueur est-il gratuit sur Android ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. L'application est gratuite. Les parties en ligne utilisent des jetons, offerts par le bonus de bienvenue et le bonus quotidien ; les achats sont facultatifs."}}, {"@type": "Question", "name": "Faut-il un code pour jouer avec ses amis ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le salon privé fonctionne par invitation, depuis la messagerie ou le profil d'un ami."}}, {"@type": "Question", "name": "Peut-on jouer contre un ami qui est sur ordinateur ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Les joueurs Android, navigateur et Linux se retrouvent aux mêmes tables."}}, {"@type": "Question", "name": "Que se passe-t-il si je reçois un appel pendant une partie ?", "acceptedAnswer": {"@type": "Answer", "text": "Après 20 secondes, le jeu joue une carte autorisée pour vous ; vous reprenez la main à votre retour."}}]}]}
+</script>
+</head>
+<body>
+<header class="bandeau">
+<img src="images/application-jeu-de-tarot-android-tournoi-week-end.webp" width="1280" height="720" alt="Application jeu de tarot Android : écran du tournoi multijoueur du week-end">
+<div class="titre">
+<p class="fil"><a href="https://tarot-gothique-2026.site/">Application jeu de tarot Android</a> › Le tarot multijoueur sur Android</p>
+<h1>Le tarot multijoueur sur Android</h1>
+<p class="chapo">Votre téléphone suffit pour trouver une table de tarot à toute heure : l'application jeu de tarot Android réunit des joueurs en ligne, entre amis ou en tournoi.</p>
+<div class="boutons">
+<a class="badge-play" href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" aria-label="Disponible sur Google Play : télécharger Tarot Gothique"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>DISPONIBLE SUR</small><strong>Google Play</strong></span></a>
+<a class="btn sec" href="https://tarot-gothique-2026.com/jouer/">Jouer maintenant dans Chrome</a>
+</div>
+<p class="statut">L'application est disponible gratuitement sur Google Play, pour Android 7.0 et plus. La même partie se joue aussi dans Chrome, sans rien installer.</p>
+</div>
+</header>
+<main>
+<section>
+<h2>Du canapé à la table de tarot, en trois touches</h2>
+<p>Ouvrez l'application, choisissez le jeu en ligne, puis le nombre de joueurs : 3, 4 ou 5. Le tarot multijoueur sur Android se joue en temps réel, avec de vrais adversaires connectés au même moment depuis leur téléphone, leur tablette, un navigateur ou un ordinateur sous Linux. Votre compte est le même partout : vous pouvez commencer une soirée sur la tablette et la finir sur le téléphone.</p>
+<p>Les parties en ligne se jouent avec des jetons. Le bonus de bienvenue, versé une fois par compte, et le bonus quotidien permettent de jouer sans rien acheter. La boutique reste facultative.</p>
+</section>
+<section>
+<h2>Jouer entre amis sans partager de code</h2>
+<p>Le salon privé est la façon la plus simple de réunir vos amis :</p>
+<ol>
+<li>Ouvrez la messagerie ou le profil d'un ami.</li>
+<li>Choisissez le nombre de joueurs et la mise : 200, 500, 1 000 ou 2 000 jetons.</li>
+<li>Envoyez les invitations : vos amis ont 90 secondes pour vous rejoindre.</li>
+</ol>
+<p>Une place reste vide ? L'IA la prend, et la partie démarre quand même. Votre liste d'amis montre qui est connecté, et elle peut compter jusqu'à 200 amis.</p>
+</section>
+<section>
+<h2>Discuter pendant la partie, dans votre langue</h2>
+<p>Sur un petit écran, taper un long message pendant une donne n'est pas pratique. L'application propose des messages rapides et des émojis, accessibles d'une touche. Les messages écrits sont traduits automatiquement dans la langue de chaque joueur : un joueur espagnol et un joueur français peuvent se taquiner à la même table.</p>
+</section>
+<section>
+<h2>Un rythme pensé pour le mobile</h2>
+<p>Chaque joueur dispose de 20 secondes pour parler ou jouer sa carte. Passé ce délai, le jeu passe ou joue une carte autorisée à sa place ; s'il reste absent, son délai descend à 10 secondes. Un appel entrant ou une notification ne bloquent donc jamais la table plus de quelques secondes. Une partie compte trois manches, puis le tableau des scores donne le classement.</p>
+</section>
+<section>
+<h2>Le tournoi du week-end</h2>
+<p>Chaque week-end, l'application organise un tournoi de tarot en ligne en trois jours :</p>
+<div class="grille">
+<div class="carte"><h3>Vendredi</h3><p>Qualifications, ouvertes à tous. Elles déterminent votre catégorie de couleur.</p></div>
+<div class="carte"><h3>Samedi</h3><p>La Grande Compétition, avec un podium par couleur.</p></div>
+<div class="carte"><h3>Dimanche</h3><p>Le Tournoi Final. Au-delà de 50 classés sur un podium, les lots passent à 15 000, 10 000 et 5 000 jetons.</p></div>
+</div>
+<p>Les lots sont versés en jetons de jeu : ils servent à jouer, pas à gagner de l'argent.</p>
+</section>
+<section>
+<h2>Bon à savoir avant de jouer en ligne</h2>
+<ul>
+<li>Une connexion Internet est nécessaire, en Wi-Fi comme en 4G ou 5G.</li>
+<li>L'application est gratuite sur Google Play, avec des achats intégrés facultatifs.</li>
+<li>Pour s'entraîner avant d'affronter d'autres joueurs, les parties <a href="jouer-au-tarot-contre-ordinateur-android.html">contre l'ordinateur</a> sont gratuites et sans jetons.</li>
+<li>Les règles du jeu sont expliquées sur notre site <a href="https://tarot-gothique-2026.fr/jeu-de-tarot-multijoueur.html">du jeu de tarot multijoueur</a>.</li>
+</ul>
+</section>
+<section>
+<h2>Questions fréquentes</h2>
+<details><summary>Le tarot multijoueur est-il gratuit sur Android ?</summary><p>Oui. L&#x27;application est gratuite. Les parties en ligne utilisent des jetons, offerts par le bonus de bienvenue et le bonus quotidien ; les achats sont facultatifs.</p></details><details><summary>Faut-il un code pour jouer avec ses amis ?</summary><p>Non. Le salon privé fonctionne par invitation, depuis la messagerie ou le profil d&#x27;un ami.</p></details><details><summary>Peut-on jouer contre un ami qui est sur ordinateur ?</summary><p>Oui. Les joueurs Android, navigateur et Linux se retrouvent aux mêmes tables.</p></details><details><summary>Que se passe-t-il si je reçois un appel pendant une partie ?</summary><p>Après 20 secondes, le jeu joue une carte autorisée pour vous ; vous reprenez la main à votre retour.</p></details>
+</section>
+<section>
+<h2>Les autres guides de l'application</h2>
+<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><h3>Jouer au tarot contre l&#x27;ordinateur sur Android</h3><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><h3>Jouer au tarot entre amis sur Android</h3><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-tablette-android.html"><h3>Le jeu de tarot sur tablette Android</h3><p>Comment la table s&#x27;adapte aux grands écrans, en paysage, sans perdre en netteté.</p></a><a class="carte" style="text-decoration:none" href="application-tarot-a-5-android.html"><h3>Le tarot à 5 dans l&#x27;application Android</h3><p>Appel du Roi, partenaire secret et quinze cartes en main, pensés pour un écran tactile.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><h3>Tout sur l'application</h3><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
+<p>Les règles du jeu elles-mêmes (Bouts, Excuse, contrats) sont expliquées sur <a href="https://tarot-gothique-2026.fr/">jeu de tarot .fr</a>.</p>
+</section>
+</main>
+<footer>
+<p>© 2026 Tarot Gothique (Cyril Darbost) · <a href="https://tarot-gothique-2026.site/">Application jeu de tarot Android</a> · <a href="https://tarot-gothique-2026.com/">Site officiel Tarot Gothique 2026</a> · <a href="https://tarot-gothique-2026.fr/">Règles du jeu de tarot</a> · <a href="https://tarot-gothique-2026.com/privacy.html">Confidentialité</a> · <a href="https://discord.gg/PAgE8Y3MSN">Discord</a></p>
+</footer>
+</body>
+</html>
