@@ -18,7 +18,15 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
+<style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
@@ -28,6 +36,7 @@ header.bandeau::after{content:"";position:absolute;inset:0;background:linear-gra
 header.bandeau .titre{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:clamp(80px,22vh,200px) 16px 36px}
 @media (max-width:900px){header.bandeau img{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:.9}header.bandeau::after{display:none}header.bandeau .titre{padding:18px 16px 28px}}
 h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ex-h1 {font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .chapo{font-size:1.12rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:13px 20px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07080f;text-decoration:none;font-weight:700}
@@ -38,7 +47,9 @@ nav.menu ul{display:flex;gap:18px;list-style:none;margin:0 auto;padding:10px 16p
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
+.ex-h2 {font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
 h3{font-size:1.12rem;margin:0 0 .35em}
+.ex-h3 {font-size:1.12rem;margin:0 0 .35em}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:16px}
@@ -65,7 +76,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <img src="images/application-jeu-de-tarot-android-partie-hors-ligne.webp" width="1280" height="720" alt="Application tarot Android : une partie contre l&#x27;IA juste après l&#x27;installation">
 <div class="titre">
 <p class="fil"><a href="https://tarot-gothique-2026.site/">Application jeu de tarot Android</a> › Installer l&#x27;application tarot Android</p>
-<h1>Installer l&#x27;application tarot Android</h1>
+<h1 class="ex-h1" data-niv="1">Installer l'application de jeu de tarot Android</h1>
 <p class="chapo">Avant d'installer une application de tarot sur Android, on veut savoir si elle tourne sur son appareil, ce qu'elle demande comme accès et s'il faut créer un compte. Voici les réponses pour Tarot Gothique 2026.</p>
 <div class="boutons">
 <a class="badge-play" href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" aria-label="Disponible sur Google Play : télécharger Tarot Gothique"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>DISPONIBLE SUR</small><strong>Google Play</strong></span></a>
@@ -76,15 +87,15 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 </header>
 <main>
 <section>
-<h2>Compatibilité</h2>
+<h2 class="ex-h2" data-niv="2">Compatibilité du jeu de tarot Android</h2>
 <div class="grille">
-<div class="carte"><h3>Android 7.0 et plus</h3><p>L'application s'installe depuis Google Play sur les téléphones et tablettes sous Android 7.0 ou une version plus récente.</p></div>
-<div class="carte"><h3>Téléphone ou tablette</h3><p>Sur grand écran, toute l'interface s'agrandit ; voir le <a href="jeu-de-tarot-tablette-android.html">tarot sur tablette</a>.</p></div>
-<div class="carte"><h3>Connexion Internet</h3><p>Elle est nécessaire pour lancer une partie, y compris contre l'IA.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Android 7.0 et plus</div><p>L'application s'installe depuis Google Play sur les téléphones et tablettes sous Android 7.0 ou une version plus récente.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Téléphone ou tablette</div><p>Sur grand écran, toute l'interface s'agrandit ; voir le <a href="jeu-de-tarot-tablette-android.html">tarot sur tablette</a>.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Connexion Internet</div><p>Elle est nécessaire pour lancer une partie, y compris contre l'IA.</p></div>
 </div>
 </section>
 <section>
-<h2>Les autorisations demandées</h2>
+<h3 class="ex-h2" data-niv="2">Les autorisations du jeu de tarot</h3>
 <p>L'application ne demande aucun accès à la caméra, au micro, aux contacts, à la position ni à vos fichiers. Aucune autorisation Android n'est demandée au premier lancement. Les accès déclarés sur la fiche Google Play servent au fonctionnement du jeu :</p>
 <ul>
 <li><strong>Internet et état du réseau</strong> : jouer, retrouver ses amis, synchroniser son compte.</li>
@@ -94,11 +105,11 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 </ul>
 </section>
 <section>
-<h2>Faut-il créer un compte ?</h2>
+<h4 class="ex-h2" data-niv="2">Faut-il un compte pour le jeu de tarot ?</h4>
 <p>Non, pas pour commencer. Au premier lancement, vous pouvez jouer tout de suite en solo contre l'IA ou suivre l'École du tarot, sans compte ni jetons. Le compte, créé avec Google ou une adresse e-mail, devient utile pour les tables en ligne, le salon privé entre amis et le tournoi : il garde vos jetons et vos amis d'un appareil à l'autre, et vous reçoit avec 5 000 jetons offerts.</p>
 </section>
 <section>
-<h2>Les premiers pas après l'installation</h2>
+<h5 class="ex-h2" data-niv="2">Premiers pas dans le jeu de tarot</h5>
 <ol>
 <li><strong>L'École du tarot</strong> si vous découvrez le jeu : des parties guidées, coup par coup.</li>
 <li><strong>Une partie <a href="jouer-au-tarot-contre-ordinateur-android.html">contre l'ordinateur</a></strong> à 3, 4 ou 5, pour prendre ses repères.</li>
@@ -107,12 +118,12 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <p>Ce qui est gratuit et ce qui ne l'est pas est détaillé sur la page <a href="jeu-de-tarot-gratuit-android.html">jeu de tarot gratuit sur Android</a>. Les règles sont expliquées sur <a href="https://tarot-gothique-2026.fr/jeu-de-tarot-francais.html">notre guide du tarot français</a>. Les illustrations du jeu ont été réalisées avec l'aide de l'IA.</p>
 </section>
 <section>
-<h2>Questions fréquentes</h2>
+<h6 class="ex-h2" data-niv="2">Installer le jeu de tarot : vos questions</h6>
 <details><summary>Sur quelles versions d&#x27;Android l&#x27;application tarot fonctionne-t-elle ?</summary><p>Sur Android 7.0 et les versions plus récentes, téléphone ou tablette.</p></details><details><summary>L&#x27;application tarot accède-t-elle à mes contacts ou à ma position ?</summary><p>Non. Elle ne demande aucun accès à la caméra, au micro, aux contacts, à la position ni à vos fichiers.</p></details><details><summary>Faut-il un compte pour jouer au tarot sur Android ?</summary><p>Non pour le solo contre l&#x27;IA et l&#x27;École du tarot. Un compte Google ou e-mail est nécessaire pour jouer en ligne avec d&#x27;autres joueurs.</p></details><details><summary>Peut-on jouer sans connexion Internet ?</summary><p>Non. Une connexion est nécessaire pour lancer une partie, même contre l&#x27;IA.</p></details>
 </section>
 <section>
-<h2>Les autres guides de l'application</h2>
-<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><h3>Jouer au tarot contre l&#x27;ordinateur sur Android</h3><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><h3>Jouer au tarot entre amis sur Android</h3><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-tablette-android.html"><h3>Le jeu de tarot sur tablette Android</h3><p>Comment la table s&#x27;adapte aux grands écrans, en paysage, sans perdre en netteté.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><h3>Le tarot multijoueur sur Android</h3><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="application-tarot-a-5-android.html"><h3>Le tarot à 5 dans l&#x27;application Android</h3><p>Appel du Roi, partenaire secret et quinze cartes en main, pensés pour un écran tactile.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><h3>Le jeu de tarot gratuit sur Android</h3><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><h3>Tout sur l'application</h3><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
+<div class="ex-h2" data-niv="2">Les autres guides de l'application</div>
+<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot contre l&#x27;ordinateur sur Android</div><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot entre amis sur Android</div><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-tablette-android.html"><div class="ex-h3" data-niv="3">Le jeu de tarot sur tablette Android</div><p>Comment la table s&#x27;adapte aux grands écrans, en paysage, sans perdre en netteté.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><div class="ex-h3" data-niv="3">Le tarot multijoueur sur Android</div><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="application-tarot-a-5-android.html"><div class="ex-h3" data-niv="3">Le tarot à 5 dans l&#x27;application Android</div><p>Appel du Roi, partenaire secret et quinze cartes en main, pensés pour un écran tactile.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><div class="ex-h3" data-niv="3">Le jeu de tarot gratuit sur Android</div><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><div class="ex-h3" data-niv="3">Tout sur l'application</div><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
 <p>Les règles du jeu elles-mêmes (Bouts, Excuse, contrats) sont expliquées sur <a href="https://tarot-gothique-2026.fr/">jeu de tarot .fr</a>.</p>
 </section>
 </main>

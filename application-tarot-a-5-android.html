@@ -18,7 +18,15 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
+<style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
@@ -28,6 +36,7 @@ header.bandeau::after{content:"";position:absolute;inset:0;background:linear-gra
 header.bandeau .titre{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:clamp(80px,22vh,200px) 16px 36px}
 @media (max-width:900px){header.bandeau img{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:.9}header.bandeau::after{display:none}header.bandeau .titre{padding:18px 16px 28px}}
 h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ex-h1 {font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .chapo{font-size:1.12rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:13px 20px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07080f;text-decoration:none;font-weight:700}
@@ -38,7 +47,9 @@ nav.menu ul{display:flex;gap:18px;list-style:none;margin:0 auto;padding:10px 16p
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
+.ex-h2 {font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
 h3{font-size:1.12rem;margin:0 0 .35em}
+.ex-h3 {font-size:1.12rem;margin:0 0 .35em}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:16px}
@@ -65,7 +76,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <img src="images/application-jeu-de-tarot-android-partie-hors-ligne.webp" width="1280" height="720" alt="Application jeu de tarot Android : partie de tarot à 5 en cours sur téléphone">
 <div class="titre">
 <p class="fil"><a href="https://tarot-gothique-2026.site/">Application jeu de tarot Android</a> › Le tarot à 5 dans l&#x27;application Android</p>
-<h1>Le tarot à 5 dans l&#x27;application Android</h1>
+<h1 class="ex-h1" data-niv="1">Le jeu de tarot à 5 dans l'application Android</h1>
 <p class="chapo">Réunir cinq joueurs autour d'une table n'est pas toujours simple. Sur Android, l'application jeu de tarot vous installe à une table de 5 en quelques secondes, avec ou sans amis.</p>
 <div class="boutons">
 <a class="badge-play" href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" aria-label="Disponible sur Google Play : télécharger Tarot Gothique"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>DISPONIBLE SUR</small><strong>Google Play</strong></span></a>
@@ -76,40 +87,40 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 </header>
 <main>
 <section>
-<h2>Une table de cinq, même quand on n'est que deux</h2>
+<h2 class="ex-h2" data-niv="2">Une table de jeu de tarot à cinq, même à deux</h2>
 <p>Le tarot à 5 est souvent la formule des grandes soirées, et la plus difficile à réunir. L'application jeu de tarot Android la rend disponible à tout moment :</p>
 <div class="grille">
-<div class="carte"><h3>En solo</h3><p>Quatre adversaires gérés par l'IA, gratuitement et sans jetons. Idéal pour apprendre l'appel du Roi.</p></div>
-<div class="carte"><h3>Entre amis</h3><p>Un salon privé à 5 sur invitation ; les places que vos amis ne prennent pas reviennent à l'IA.</p></div>
-<div class="carte"><h3>En ligne</h3><p>Des tables de 5 avec de vrais joueurs, sur Android, navigateur ou Linux.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">En solo</div><p>Quatre adversaires gérés par l'IA, gratuitement et sans jetons. Idéal pour apprendre l'appel du Roi.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Entre amis</div><p>Un salon privé à 5 sur invitation ; les places que vos amis ne prennent pas reviennent à l'IA.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">En ligne</div><p>Des tables de 5 avec de vrais joueurs, sur Android, navigateur ou Linux.</p></div>
 </div>
 </section>
 <section>
-<h2>L'appel du Roi en une touche</h2>
+<h3 class="ex-h2" data-niv="2">L'appel du Roi du jeu de tarot en une touche</h3>
 <p>Quand vous prenez à 5, l'application vous propose les quatre couleurs : touchez celle du Roi que vous appelez. Le reste se fait tout seul : le joueur qui détient ce Roi devient votre partenaire, sans que personne le sache. Quand ce Roi tombe, les camps se révèlent à toute la table.</p>
 <p>L'application applique aussi les cas particuliers : si le Roi appelé dort au chien, ou si vous appelez un Roi que vous avez en main, vous jouez seul contre quatre. Au premier tour, la couleur appelée ne peut pas être entamée, sauf avec le Roi lui-même : c'est une règle maison de Tarot Gothique.</p>
 </section>
 <section>
-<h2>Quinze cartes lisibles sur un écran de téléphone</h2>
+<h4 class="ex-h2" data-niv="2">Quinze cartes de jeu de tarot sur un téléphone</h4>
 <p>À 5, chaque main compte 15 cartes. La table se joue en paysage, et l'éventail est calculé pour tenir entièrement à l'écran d'un smartphone. Les cartes que vous n'avez pas le droit de jouer ne partent pas : impossible de renoncer par erreur. Sur tablette, la table s'agrandit, comme expliqué dans notre page sur <a href="jeu-de-tarot-tablette-android.html">le jeu de tarot sur tablette Android</a>.</p>
 </section>
 <section>
-<h2>Les comptes du tarot à 5, faits pour vous</h2>
+<h5 class="ex-h2" data-niv="2">Les comptes du jeu de tarot à 5, faits pour vous</h5>
 <p>Le partage des points à 5 est la partie la plus redoutée des feuilles de marque. L'application la fait à votre place : le preneur reçoit deux parts, son partenaire une, et chaque défenseur paie une part. Quand le preneur joue seul, il encaisse ou paie quatre parts. Le tableau des scores détaille chaque donne : écart au seuil, multiplicateur du contrat, Petit au bout, poignées.</p>
 <p>Les poignées s'annoncent dès 8 atouts à 5 joueurs (10 pour une double, 13 pour une triple), et l'application ne propose l'annonce que lorsque vous y avez droit.</p>
 </section>
 <section>
-<h2>Des adversaires IA qui connaissent le tarot à 5</h2>
+<div class="ex-h2" data-niv="2">Des adversaires IA qui connaissent le tarot à 5</div>
 <p>Les adversaires gérés par l'IA ne jouent pas au hasard. Un preneur IA n'appelle jamais un Roi dans une couleur où il n'a aucune carte, et il ne vide jamais la couleur appelée à l'écart. Avec un jeu exceptionnel, dix atouts et deux Rois, il s'appelle lui-même et tente sa chance seul. En défense, il observe qui charge les plis du preneur pour deviner le partenaire.</p>
 <p>Pour revoir les règles complètes, notre site du jeu de tarot détaille <a href="https://tarot-gothique-2026.fr/jeu-de-tarot-a-5.html">le tarot à 5 joueurs</a> avec des exemples chiffrés.</p>
 </section>
 <section>
-<h2>Questions fréquentes</h2>
+<h6 class="ex-h2" data-niv="2">Le jeu de tarot à 5 sur Android en questions</h6>
 <details><summary>Peut-on jouer au tarot à 5 seul sur Android ?</summary><p>Oui. En solo, les quatre autres places sont tenues par l&#x27;IA, gratuitement et sans jetons. Une connexion Internet est nécessaire pour lancer la partie.</p></details><details><summary>Comment appelle-t-on le Roi dans l&#x27;application ?</summary><p>Après avoir pris, vous touchez la couleur du Roi que vous appelez. Le partenaire reste secret jusqu&#x27;à ce que ce Roi soit joué.</p></details><details><summary>L&#x27;application calcule-t-elle les points du tarot à 5 ?</summary><p>Oui. Elle partage la donne entre preneur, partenaire et défenseurs et détaille le calcul dans le tableau des scores.</p></details><details><summary>Peut-on jouer à 5 avec des amis sur des appareils différents ?</summary><p>Oui. Un salon privé réunit des joueurs sur Android, navigateur et Linux ; les places libres reviennent à l&#x27;IA.</p></details>
 </section>
 <section>
-<h2>Les autres guides de l'application</h2>
-<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><h3>Jouer au tarot contre l&#x27;ordinateur sur Android</h3><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><h3>Jouer au tarot entre amis sur Android</h3><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-tablette-android.html"><h3>Le jeu de tarot sur tablette Android</h3><p>Comment la table s&#x27;adapte aux grands écrans, en paysage, sans perdre en netteté.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><h3>Le tarot multijoueur sur Android</h3><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><h3>Le jeu de tarot gratuit sur Android</h3><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="installer-application-tarot-android.html"><h3>Installer l&#x27;application tarot Android</h3><p>Compatibilité, autorisations demandées, compte facultatif et premiers pas après l&#x27;installation.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><h3>Tout sur l'application</h3><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
+<div class="ex-h2" data-niv="2">Les autres guides de l'application</div>
+<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot contre l&#x27;ordinateur sur Android</div><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot entre amis sur Android</div><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-tablette-android.html"><div class="ex-h3" data-niv="3">Le jeu de tarot sur tablette Android</div><p>Comment la table s&#x27;adapte aux grands écrans, en paysage, sans perdre en netteté.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><div class="ex-h3" data-niv="3">Le tarot multijoueur sur Android</div><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><div class="ex-h3" data-niv="3">Le jeu de tarot gratuit sur Android</div><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="installer-application-tarot-android.html"><div class="ex-h3" data-niv="3">Installer l&#x27;application tarot Android</div><p>Compatibilité, autorisations demandées, compte facultatif et premiers pas après l&#x27;installation.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><div class="ex-h3" data-niv="3">Tout sur l'application</div><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
 <p>Les règles du jeu elles-mêmes (Bouts, Excuse, contrats) sont expliquées sur <a href="https://tarot-gothique-2026.fr/">jeu de tarot .fr</a>.</p>
 </section>
 </main>

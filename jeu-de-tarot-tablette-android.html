@@ -18,7 +18,15 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
+<style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+:root{--fond:#07080f;--carte:#111426;--bord:#28305a;--accent:#47d4ff;--accent2:#b07cff;--texte:#e9ecf8;--doux:#a7add0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
@@ -28,6 +36,7 @@ header.bandeau::after{content:"";position:absolute;inset:0;background:linear-gra
 header.bandeau .titre{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:clamp(80px,22vh,200px) 16px 36px}
 @media (max-width:900px){header.bandeau img{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:.9}header.bandeau::after{display:none}header.bandeau .titre{padding:18px 16px 28px}}
 h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ex-h1 {font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.12;margin:0 0 .4em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .chapo{font-size:1.12rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:13px 20px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07080f;text-decoration:none;font-weight:700}
@@ -38,7 +47,9 @@ nav.menu ul{display:flex;gap:18px;list-style:none;margin:0 auto;padding:10px 16p
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
+.ex-h2 {font-size:1.55rem;margin:2em 0 .5em;line-height:1.25;color:var(--accent)}
 h3{font-size:1.12rem;margin:0 0 .35em}
+.ex-h3 {font-size:1.12rem;margin:0 0 .35em}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:16px}
@@ -65,7 +76,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <img src="images/application-jeu-de-tarot-android-accueil.webp" width="1280" height="720" alt="Application jeu de tarot Android : écran d&#x27;accueil en paysage, capture sur téléphone">
 <div class="titre">
 <p class="fil"><a href="https://tarot-gothique-2026.site/">Application jeu de tarot Android</a> › Le jeu de tarot sur tablette Android</p>
-<h1>Le jeu de tarot sur tablette Android</h1>
+<h1 class="ex-h1" data-niv="1">Le jeu de tarot sur tablette Android</h1>
 <p class="chapo">Une tablette, c'est la place qui manque à un téléphone pour voir sa main, le pli et les adversaires d'un seul coup d'œil. Voici ce que l'application jeu de tarot Android fait de cet espace, et ce qui ne change pas.</p>
 <div class="boutons">
 <a class="badge-play" href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" aria-label="Disponible sur Google Play : télécharger Tarot Gothique"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>DISPONIBLE SUR</small><strong>Google Play</strong></span></a>
@@ -76,7 +87,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 </header>
 <main>
 <section>
-<h2>À partir de quelle taille la table grandit</h2>
+<h2 class="ex-h2" data-niv="2">La table de jeu de tarot grandit sur tablette</h2>
 <p>L'application a d'abord été dessinée pour un téléphone tenu en paysage. Quand l'écran dépasse une surface de référence de 1 100 × 620 points, toute l'interface est agrandie d'un même facteur : textes, avatars, cartes et boutons grandissent ensemble et gardent leur disposition.</p>
 <p>Le point est l'unité d'affichage d'Android : il dépend de la densité de l'écran, et non du nombre de pixels annoncé sur la boîte. C'est pourquoi deux tablettes de même définition peuvent donner un résultat différent.</p>
 <div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;min-width:420px">
@@ -91,24 +102,24 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <p>Sous cette référence, une petite tablette garde la taille d'affichage du téléphone : c'est la place autour des cartes qui augmente. Au-delà, la densité d'affichage est relevée du même facteur, pour que les images et l'accueil en 3D restent nets.</p>
 </section>
 <section>
-<h2>Trois zooms qui se commandent du doigt</h2>
+<h3 class="ex-h2" data-niv="2">Trois zooms du jeu de tarot au doigt</h3>
 <p>L'agrandissement général est automatique. Trois autres se déclenchent en pleine partie, d'un simple toucher :</p>
 <div class="grille">
-<div class="carte"><h3>Votre main</h3><p>Touchez votre avatar : vos cartes passent à une fois et demie leur taille. Un second toucher les remet à leur taille normale.</p></div>
-<div class="carte"><h3>Le pli en cours</h3><p>Touchez le pli au centre de la table : il grandit par paliers de 30 %, trois fois, puis revient à sa taille de départ.</p></div>
-<div class="carte"><h3>Le dernier pli</h3><p>Il reste affiché en haut à droite. Touchez-le pour l'agrandir et vérifier quelle carte est tombée.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Votre main</div><p>Touchez votre avatar : vos cartes passent à une fois et demie leur taille. Un second toucher les remet à leur taille normale.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Le pli en cours</div><p>Touchez le pli au centre de la table : il grandit par paliers de 30 %, trois fois, puis revient à sa taille de départ.</p></div>
+<div class="carte"><div class="ex-h3" data-niv="3">Le dernier pli</div><p>Il reste affiché en haut à droite. Touchez-le pour l'agrandir et vérifier quelle carte est tombée.</p></div>
 </div>
 <p>Quand la main est agrandie, la bande qu'elle occupe en bas reste limitée à 29 % de la hauteur de l'écran, avec un maximum : le pli central reste dégagé.</p>
 <figure><img src="images/application-jeu-de-tarot-android-pli-tactile.webp" width="1280" height="720" loading="lazy" alt="Application jeu de tarot Android : pli au centre de la table, capture sur téléphone"><figcaption>Le pli au centre de la table (capture sur téléphone) : un toucher l'agrandit.</figcaption></figure>
 </section>
 <section>
-<h2>Vingt-quatre cartes sans en perdre une</h2>
+<h4 class="ex-h2" data-niv="2">Vingt-quatre cartes de jeu de tarot sans en perdre une</h4>
 <p>Au tarot, la main dépend du nombre de joueurs : 24 cartes à trois, 18 à quatre, 15 à cinq. L'application les range sur deux rangées, triées par couleur : pique, carreau, trèfle, cœur, puis les atouts et l'Excuse.</p>
 <p>La partie à trois est la plus exigeante : douze cartes par rangée, et quinze par rangée quand le preneur fait son écart avec le chien en main. Les cartes se resserrent alors juste assez pour que la main reste entière à l'écran, à côté de l'avatar. Plus la tablette est large, moins elles ont besoin de se chevaucher.</p>
 <figure><img src="images/application-jeu-de-tarot-android-partie-hors-ligne.webp" width="1280" height="720" loading="lazy" alt="Application jeu de tarot Android : table de jeu en paysage, main du joueur en bas, capture sur téléphone"><figcaption>La même disposition sert sur téléphone et sur tablette : pli au centre, main en bas, adversaires autour (capture sur téléphone).</figcaption></figure>
 </section>
 <section>
-<h2>Paysage ou portrait : écran par écran</h2>
+<h5 class="ex-h2" data-niv="2">Le jeu de tarot en paysage ou en portrait</h5>
 <p>La table se joue en paysage, l'orientation qui laisse le plus de place au pli. D'autres écrans sont plus souples :</p>
 <ul>
 <li><strong>Table de jeu et vidéos :</strong> paysage. Les vidéos d'introduction et de fin de partie s'affichent sans être rognées.</li>
@@ -119,7 +130,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <p>Pendant une partie, l'application demande le plein écran : les barres d'Android laissent la place à la table.</p>
 </section>
 <section>
-<h2>Bien s'installer pour une longue partie</h2>
+<div class="ex-h2" data-niv="2">Bien s'installer pour une longue partie</div>
 <ol class="etapes">
 <li><strong>Posez la tablette.</strong> Sur un support ou à plat, les deux mains sont libres et la table reste entière sous les yeux.</li>
 <li><strong>Réglez la taille des cartes.</strong> Essayez la main agrandie dès la première donne, puis gardez la taille qui vous convient.</li>
@@ -129,17 +140,17 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font-size:14px;text-al
 <p>Une partie compte trois manches. Pour découvrir les réglages sans enjeu, le plus simple est de <a href="jouer-au-tarot-contre-ordinateur-android.html">jouer contre l'ordinateur</a> : ces parties ne demandent aucun jeton.</p>
 </section>
 <section>
-<h2>Chacun son écran, ou le même compte partout</h2>
+<div class="ex-h2" data-niv="2">Chacun son écran, ou le même compte partout</div>
 <p>Commencez sur la tablette du salon, continuez sur votre téléphone : avec un compte, vos jetons et vos amis se retrouvent d'un appareil à l'autre, et aussi sur PC ou dans le navigateur. L'agrandissement des grands écrans existe également sur ces versions.</p>
 <p>Une tablette ne se partage pas entre plusieurs joueurs autour de la table : chacun joue sur son appareil. Pour réunir des proches, ouvrez une <a href="jouer-au-tarot-entre-amis-android.html">table privée entre amis</a> ; les places vides sont tenues par l'IA.</p>
 </section>
 <section>
-<h2>Questions fréquentes</h2>
+<h6 class="ex-h2" data-niv="2">Le jeu de tarot sur tablette en questions</h6>
 <details><summary>L&#x27;application jeu de tarot fonctionne-t-elle sur tablette Android ?</summary><p>Oui. Au-delà d&#x27;une surface d&#x27;environ 1 100 × 620 points, toute l&#x27;interface s&#x27;agrandit d&#x27;un même facteur. Sur une tablette plus petite, l&#x27;affichage garde la taille du téléphone.</p></details><details><summary>Comment agrandir les cartes sur une tablette ?</summary><p>Touchez votre avatar pour agrandir votre main, le pli central pour l&#x27;agrandir par paliers, ou le dernier pli, en haut à droite, pour le revoir en plus grand.</p></details><details><summary>Peut-on jouer au tarot en portrait sur une tablette ?</summary><p>La table de jeu se joue en paysage. L&#x27;accueil et le tableau des scores acceptent aussi le portrait.</p></details><details><summary>Peut-on jouer à plusieurs sur la même tablette ?</summary><p>Non. Chaque joueur utilise son appareil. Seul sur la tablette, vous jouez contre l&#x27;IA ou avec d&#x27;autres joueurs en ligne.</p></details><details><summary>Faut-il Internet pour jouer sur une tablette Wi-Fi ?</summary><p>Oui. Une connexion est nécessaire pour lancer une partie, même dans le mode Hors ligne contre l&#x27;IA.</p></details><details><summary>Retrouve-t-on son compte de la tablette sur le téléphone ?</summary><p>Oui. Connecté au même compte, vous retrouvez vos jetons et vos amis sur vos appareils.</p></details>
 </section>
 <section>
-<h2>Les autres guides de l'application</h2>
-<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><h3>Jouer au tarot contre l&#x27;ordinateur sur Android</h3><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><h3>Jouer au tarot entre amis sur Android</h3><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><h3>Le tarot multijoueur sur Android</h3><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="application-tarot-a-5-android.html"><h3>Le tarot à 5 dans l&#x27;application Android</h3><p>Appel du Roi, partenaire secret et quinze cartes en main, pensés pour un écran tactile.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><h3>Le jeu de tarot gratuit sur Android</h3><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="installer-application-tarot-android.html"><h3>Installer l&#x27;application tarot Android</h3><p>Compatibilité, autorisations demandées, compte facultatif et premiers pas après l&#x27;installation.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><h3>Tout sur l'application</h3><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
+<div class="ex-h2" data-niv="2">Les autres guides de l'application</div>
+<div class="grille"><a class="carte" style="text-decoration:none" href="jouer-au-tarot-contre-ordinateur-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot contre l&#x27;ordinateur sur Android</div><p>Parties en solo contre l&#x27;IA, à 3, 4 ou 5 joueurs : gratuites, sans jetons, avec vos statistiques.</p></a><a class="carte" style="text-decoration:none" href="jouer-au-tarot-entre-amis-android.html"><div class="ex-h3" data-niv="3">Jouer au tarot entre amis sur Android</div><p>Tables privées sur invitation, amis connectés, messages rapides et traduction du chat.</p></a><a class="carte" style="text-decoration:none" href="tarot-multijoueur-android.html"><div class="ex-h3" data-niv="3">Le tarot multijoueur sur Android</div><p>Tables en ligne, salons privés, chat traduit et tournoi du week-end, depuis votre téléphone.</p></a><a class="carte" style="text-decoration:none" href="application-tarot-a-5-android.html"><div class="ex-h3" data-niv="3">Le tarot à 5 dans l&#x27;application Android</div><p>Appel du Roi, partenaire secret et quinze cartes en main, pensés pour un écran tactile.</p></a><a class="carte" style="text-decoration:none" href="jeu-de-tarot-gratuit-android.html"><div class="ex-h3" data-niv="3">Le jeu de tarot gratuit sur Android</div><p>Ce qui est gratuit dans l&#x27;application, d&#x27;où viennent les jetons et où passe la publicité.</p></a><a class="carte" style="text-decoration:none" href="installer-application-tarot-android.html"><div class="ex-h3" data-niv="3">Installer l&#x27;application tarot Android</div><p>Compatibilité, autorisations demandées, compte facultatif et premiers pas après l&#x27;installation.</p></a><a class="carte" style="text-decoration:none" href="https://tarot-gothique-2026.site/"><div class="ex-h3" data-niv="3">Tout sur l'application</div><p>Présentation complète de l'application jeu de tarot Android.</p></a></div>
 <p>Les règles du jeu elles-mêmes (Bouts, Excuse, contrats) sont expliquées sur <a href="https://tarot-gothique-2026.fr/">jeu de tarot .fr</a>.</p>
 </section>
 </main>
