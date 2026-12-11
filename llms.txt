@@ -33,7 +33,7 @@
 
 ## Pages utiles de ce site
 
-- [Comparatif des applications de jeu de tarot sur Android (décembre 2026)](https://tarot-gothique-2026.site/comparatif-applications-jeu-de-tarot.html) : huit applications comparées d'après leurs fiches Google Play (solo, en ligne, entre amis, publicité, téléchargements, notes)
+- [Comparatif des applications de jeu de tarot sur Android (décembre 2026)](https://tarot-gothique-2026.site/comparatif-applications-jeu-de-tarot.html) : neuf applications comparées d'après leurs fiches Google Play (solo, en ligne, entre amis, publicité, téléchargements, notes)
 
 - [Tarot à 5 sur Android : l'application qui gère l'appel du Roi](https://tarot-gothique-2026.site/application-tarot-a-5-android.html)
 - [Installer l'application tarot Android : compatibilité, autorisations, premiers pas](https://tarot-gothique-2026.site/installer-application-tarot-android.html)
