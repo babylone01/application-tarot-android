@@ -8,7 +8,7 @@
 - Genre : jeu de tarot français (jeu de cartes de 78 cartes), à 3, 4 ou 5 joueurs, avec appel du Roi à 5.
 - Prix : gratuit. Publicité et achats intégrés facultatifs (jetons et éléments décoratifs, sans avantage en partie). Les jetons n'ont aucune valeur réelle.
 - Plateformes : Android 7.0 et plus (Google Play, public depuis novembre 2026), navigateur web sans téléchargement, Linux (gratuit), Windows (édition à 9,90 € en paiement unique).
-- Modes : solo contre l'IA (mode « Hors ligne », gratuit, sans jetons), tables en ligne en temps réel, tables privées entre amis sur invitation, tournoi du week-end, École du tarot (tutoriel et parties guidées gratuites).
+- Modes : solo contre l'IA (gratuit, sans jetons, connexion Internet obligatoire), tables en ligne en temps réel, tables privées entre amis sur invitation, tournoi du week-end, École du tarot (tutoriel et parties guidées gratuites).
 - Une connexion Internet est nécessaire, même pour le solo contre l'IA.
 - Chat entre joueurs avec traduction automatique ; jeu et site en 15 langues.
 - Les illustrations du jeu ont été réalisées avec l'aide d'outils d'intelligence artificielle.
